@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Simple</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div id="login" class="pantalla activa">
+        <h2>Iniciar Sesión</h2>
+
+        <input type="email" id="login-email" placeholder="Correo">
+        <div class="campo-pass">
+        <input type="password" id="login-pass" placeholder="Contraseña">
+        <span class="ojo" onclick="verPass('login-pass', this)">👁</span>
+        </div>
+
+
+        <p>Intentos: <span id="intentos">3</span></p>
+
+        <button onclick="login()">Entrar</button>
+
+        <a href="#" onclick="mostrar('registro')">Crear cuenta</a>
+        <a href="#" onclick="mostrar('recuperar')">¿Olvidaste tu contraseña?</a>
+    </div>
+
+    <!-- REGISTRO -->
+    <div id="registro" class="pantalla">
+        <h2>Registro</h2>
+
+        <input type="text" id="reg-nombre" placeholder="Nombre">
+        <input type="email" id="reg-email" placeholder="Correo">
+        <div class="campo-pass">
+        <input type="password" id="reg-pass" placeholder="Contraseña">
+        <span class="ojo" onclick="verPass('reg-pass', this)">👁</span>
+        </div>
+
+<p class="requisitos">
+    • Mínimo 6 caracteres<br>
+    • Una letra mayúscula<br>
+    • Un número
+</p>
+
+
+        <button onclick="registrar()">Registrar</button>
+
+        <a href="#" onclick="mostrar('login')">Volver</a>
+    </div>
+
+    <!-- RECUPERAR -->
+    <div id="recuperar" class="pantalla">
+        <h2>Recuperar Contraseña</h2>
+
+        <input type="email" id="rec-email" placeholder="Correo">
+        <div class="campo-pass">
+        <input type="password" id="rec-pass" placeholder="Nueva contraseña">
+        <span class="ojo" onclick="verPass('rec-pass', this)">👁</span>
+        </div>
+
+
+        <button onclick="recuperar()">Actualizar</button>
+
+        <a href="#" onclick="mostrar('login')">Volver</a>
+    </div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
